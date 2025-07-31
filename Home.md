@@ -13,6 +13,22 @@ Here, you'll find detailed documentation on the software architecture, and desig
 - Cross-platform compatibility ecosystem
 - Multiple classic games included
 
+## Tech Stack
+
+**Backend:**
+
+- Node.js with Express framework
+- WebSocket server for real-time communication
+- TypeScript for type safety
+- MessagePack for efficient binary serialization (handheld console client - embedded electronic device)
+- JSON for web/mobile client communication
+
+**Frontend:**
+
+- Next.js React framework
+- WebSocket client for real-time gameplay
+- Responsive design for cross-platform compatibility
+
 ## Getting Started
 
 - **Players**: Check out the [Player Guide](https://github.com/NatsuDrag9/multiplayer-arcade/wiki/Player-Guide) for setup instructions
