@@ -23,6 +23,8 @@ Here, you'll find detailed documentation on the software architecture, and desig
 
 Initially, this project began as an extension to my previous [Tetris Multiplayer Game](https://github.com/NatsuDrag9/tetris-multiplayer) project. As I progressed, this project turned into a full-fledged web-app comprising the web-based client (frontend) and the gaming server (backend) for the envisioned cross-platform gaming system.
 
+Finally, this project was inspired by [Harishankar](https://github.com/codetiger) and [Ashish Patil](https://github.com/code2k13)'s [Game Tiger](https://github.com/codetiger/GameTiger).
+
 <!-- Web-app
 1. Home Page
     - Introduction:
